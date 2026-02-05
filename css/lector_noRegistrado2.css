@@ -1,0 +1,270 @@
+@charset "utf-8";
+
+/* Reset de estilos */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+	font-family: Arial, sans-serif;
+	background-color: #f4f4f9;
+	color: #333;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/*FIN DE INICIALIZACION*/
+
+body.tema-oscuro {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	gap: 50px;
+	color: #fff;
+	background-image: url("../imagenes/biblio.jpg"); /* Cambia esto con la ruta de tu imagen */
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+}
+
+body.tema-claro  {
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	gap: 50px;
+	color: #fff;
+	background-image: url("../imagenes/biblio2.jpg"); /* Cambia esto con la ruta de tu imagen */
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+}
+
+/* Fondo borroso en el header y footer */
+header, footer {
+	background-color: rgba(0, 0, 0, 0.6);
+	backdrop-filter: blur(8px); /* Efecto de desenfoque */
+	color: #fff;
+	padding: 10px 20px;
+	text-align: center;
+}
+
+header h1 {
+	font-size: 1.8em;
+	margin-bottom: 20px;
+	color: #f9f9f9;
+}
+
+nav ul {
+	display: flex;
+	justify-content: center;
+	gap: 20px;
+    list-style: none;
+}
+
+nav ul li a {
+	color: #4da3ff;
+	text-decoration: none;
+	font-size: 1em;
+	padding: 5px 10px;
+	transition: background 0.3s;
+}
+
+nav ul li a:hover {
+	color: #1a85ff;
+	border-radius: 4px;
+}
+
+/* Sección de catálogo */
+main {
+	flex: 1;
+	padding: 20px;
+	width: 60%;
+	max-width: 800px;
+	margin: 0 auto;
+	background-color: rgba(0, 0, 0, 0.5);
+	border-radius: 8px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+#catalogo h2 {
+	font-size: 1.6em;
+	margin-bottom: 10px;
+	color: #f1f1f1;
+}
+
+#catalogo p {
+	margin-bottom: 20px;
+	color: #e0e0e0;
+}
+
+#busqueda {
+	display: flex;
+	gap: 10px;
+	margin-bottom: 20px;
+}
+
+#busqueda input[type="text"] {
+	width: 100%;
+	padding: 8px;
+	font-size: 1em;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	background-color: rgba(255, 255, 255, 0.8);
+	color: #333;
+}
+
+#busqueda button {
+	padding: 8px 16px;
+	font-size: 1em;
+	background-color: #007bff;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: background 0.3s;
+}
+
+#busqueda button:hover {
+	background-color: #0056b3;
+}
+
+#lista-libros ul {
+	margin-top: 20px;
+}
+
+#lista-libros li {
+	margin-bottom: 8px;
+	color: #f1f1f1;
+	font-size: 1em;
+}
+
+/* Información adicional para lector no registrado */
+.acceso-lectores p {
+	margin-top: 20px;
+	color: #e0e0e0;
+}
+
+.acceso-lectores a {
+	color: #ffc107;
+	text-decoration: underline;
+}
+
+.acceso-lectores a:hover {
+	color: #ffd966;
+}
+
+/* Botón de inicio de sesión */
+.boton-login {
+	margin-top: 20px;
+	text-align: center;
+}
+
+.boton-login .btn {
+	display: inline-block;
+	padding: 10px 20px;
+	background-color: #007bff;
+	color: #fff;
+	text-decoration: none;
+	border-radius: 4px;
+	transition: background 0.3s;
+	font-size: 1em;
+}
+
+.boton-login .btn:hover {
+	background-color: #0056b3;
+}
+
+/* Estilos de la tabla de estadísticas */
+.libros_consulta {
+	color: black;
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.libros_consulta th, .libros_consulta td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+.libros_consulta th {
+    background-color: #4da3ff;
+    color: #fff;
+    font-weight: bold;
+}
+
+.libros_consulta tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.libros_consulta tr:hover {
+    background-color: #e2f1ff;
+}
+
+
+.resultado {
+	display: flex;
+	justify-content: space-between;
+	padding: 10px;
+	border: 1px solid #ddd;
+	border-radius: 5px;
+	margin-bottom: 10px;
+	font-family: Arial, sans-serif;
+}
+.campo {
+	flex: 1;
+	padding: 0 10px;
+}
+.campo strong {
+	display: block;
+	margin-bottom: 5px;
+}
+
+/* Pie de página */
+footer p {
+	font-size: 0.9em;
+	color: #f1f1f1;
+}
+
+footer{
+	margin-top: auto;
+}

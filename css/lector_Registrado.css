@@ -1,0 +1,235 @@
+@charset "utf-8";
+
+/* Reset de estilos */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body.tema-oscuro {
+	line-height: 1;
+	font-family: Arial, sans-serif;
+	background-color: #f4f4f9;
+	color: #333;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	background-image: url("../imagenes/biblio.jpg");
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	color: #fff;
+}
+
+body.tema-claro {
+	line-height: 1;
+	font-family: Arial, sans-serif;
+	background-color: #f4f4f9;
+	color: #333;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
+	background-image: url("../imagenes/biblio2.jpg");
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	color: #fff;
+}
+ol, ul {
+	list-style: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* Header */
+header {
+	background-color: rgba(0, 0, 0, 0.6);
+	color: #fff;
+	padding: 10px 20px;
+	text-align: center;
+}
+
+header h1 {
+	font-size: 1.8em;
+	margin-bottom: 10px;
+	color: #f9f9f9;
+}
+
+nav ul {
+	display: flex;
+	gap: 15px;
+	justify-content: center;
+}
+
+nav ul li a {
+	color: #4da3ff;
+	text-decoration: none;
+}
+
+nav ul li a:hover {
+	color: #1a85ff;
+    cursor: pointer;
+}
+
+
+/* Sección de bienvenida */
+#bienvenida {
+	text-align: center;
+	margin-bottom: 20px;
+}
+
+#bienvenida h2 {
+	margin-bottom: 10px;
+}
+
+/* Contenedor principal */
+main {
+	flex: 1;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding: 20px;
+	background-color: rgba(0, 0, 0, 0.5);
+	border-radius: 8px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Secciones individuales (Préstamos, Reservas, etc.) */
+section {
+	background-color: rgba(255, 255, 255, 0.9);
+	padding: 20px;
+	border-radius: 8px;
+	width: 100%;
+	max-width: 60%;
+	margin-bottom: 20px;
+	text-align: center;
+	color: #333;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+section h2 {
+	font-size: 1.5em;
+	color: #333;
+	margin-bottom: 15px;
+}
+
+/* Campos del formulario */
+.campo {
+	margin-bottom: 15px;
+	text-align: left;
+}
+
+.campo label {
+	display: block;
+	margin-bottom: 5px;
+	color: #555;
+	font-size: 0.9em;
+}
+
+.campo input[type="text"] {
+	width: 100%;
+	padding: 10px;
+	font-size: 1em;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	box-sizing: border-box;
+	background-color: rgba(255, 255, 255, 0.8);
+	color: #333;
+}
+
+/* Botones de acción */
+button[type="submit"] {
+	display: inline-block;
+	width: 100%;
+	padding: 10px;
+	font-size: 1em;
+	background-color: #4da3ff;
+	color: #fff;
+	border: none;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: background 0.3s;
+}
+
+
+button[type="submit"]:hover {
+	background-color: #0056b3;
+}
+
+/* Estilos para la tabla del historial */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background-color: #4da3ff;
+    color: #fff;
+    font-weight: bold;
+}
+
+table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+table tr:hover {
+    background-color: #e2f1ff;
+}
+
+.boton-fijo {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px; /* Ajusta el tamaño según tus necesidades */
+    height: auto;
+    cursor: pointer;
+    z-index: 1000; /* Asegura que esté encima de otros elementos */
+    transition: transform 0.2s;
+}
+
+.boton-fijo:hover {
+    transform: scale(1.1); /* Efecto de agrandado al pasar el mouse */
+}
+
+
+
+/* Footer */
+footer {
+	background-color: rgba(0, 0, 0, 0.6);
+	color: #fff;
+	text-align: center;
+	padding: 10px;
+	font-size: 0.9em;
+	margin-top: auto;
+}
